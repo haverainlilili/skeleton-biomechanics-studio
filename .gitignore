@@ -1,0 +1,10 @@
+node_modules/
+dist/
+data/
+outputs/
+public/h3-squat-experiment/
+public/h3-realphoto-experiment/
+_ik_marker_errors.sto
+tsconfig.tsbuildinfo
+.env
+.DS_Store
